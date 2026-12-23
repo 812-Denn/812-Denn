@@ -19,7 +19,7 @@ I also have a career in simracing which explains my passion for creating things 
 | **Racing** · Unity · PC |
 | Flatout is an endless rally game designed for those whos looking for a challenge trying to accumulate the highest travelled distance, players will encounter checkpoints as well as obstacles along the way, as of right now the purpose of this game is to showcase some of my LowPoly models that i have made myself |
 | **My contribution** — 3D Models and UI Design |
-| **Note** Due to my lack of skills in coding, i was assisted by AI for the core code then later fine tuned by me, however the 3D Models, Post-Processing, and Textures were made by me
+| **Note:** Due to my lack of skills in coding, i was assisted by AI for the core code then later fine tuned by me, however the 3D Models, Post-Processing, and Textures were made by me
 | 1st Gif Here |
 
 
