@@ -4,27 +4,46 @@
 
 ## About Me
 
-[Introduce yourself in two or three sentences. What kind of games do you make, and what do you enjoy working on?]
+[Hello! Im Denzel, im a 3D Artist with 1 year of experience, ive been spending my time mostly on Blender but recently ive also been learning Unity, most of my freetime is mostly spend either on polishing my skills, or practicing clean topology
 
-- **Current focus** — [What you're building or learning]
-- **Tools** — [Engines, languages, and design tools you use]
+I also have a career in simracing which explains my passion for creating things related to Motorsport
 
-[Unity Projects](#unity-projects) · [Contact](#contact)
+- **Currently learning** — Im currently trying to polish my skills in Material, Texturing, and also PostProcessing
+- **Tools I Use** —  Blender, Unity
+- **Contact** - denzkalalo@gmail.com / Whatsapp +628114346133
 
-## Unity Projects
+## Unity Projects / 3D Projects
 
-| 🎮 Project name |
+| 🎮 Flatout |
 | :--- |
-| **[Genre]** · Unity · [Language] · [Platform] |
-| [Describe what the player does and what makes the game interesting in one or two sentences.] |
-| **My contribution** — [Explain what you designed or built and how it improved the game.] |
-| [Add a playable demo, project write-up, or repository link here] |
+| **Racing** · Unity · PC |
+| Flatout is an endless rally game designed for those whos looking for a challenge trying to accumulate the highest travelled distance, players will encounter checkpoints as well as obstacles along the way, as of right now the purpose of this game is to showcase some of my LowPoly models that i have made myself |
+| **My contribution** — 3D Models and UI Design |
+| **Note** Due to my lack of skills in coding, i was assisted by AI for the core code then later fine tuned by me, however the 3D Models, Post-Processing, and Textures were made by me
+| 1st Gif Here |
+
+
+| HighPoly fictional car |
+| :--- |
+| **Tools used:** Blender, Unity** |
+| This model is a highpoly model from a fictional car made and designed by myself to showcase my skills in 3d modelling, as of right now this car had not been used for any game and might go through more revisions, but in the current state it is ready to be put in a game until further revision |
+| 2nd Gif Here |
+
+| LowPoly car collection |
+| :--- |
+| **Tools used:** Blender, Unity |
+| Different from my previous HighPoly car design, these cars are a LowPoly game ready asset that is based from real life production car (Lancia Delta Integrale, Audi Quattro S1 E2) both of these models will be put inside the current game|
+| 3rd Gif Here |
+
+| Gas Station Scene |
+| :--- |
+| **Tools used:** Blender, Unity
+| This is a scene made by me with a little guidance from AI in order to set up the scene from blender to Unity, this scene serves the purpose of showcasing my game assets and post-processing|
+| 4th Gif Here |
+
 
 <!-- Add the next Unity project here. Leave a blank line between tables. -->
 
-## Contact
-
-[Your preferred public contact link]
 
 <!--
 COPY THIS TEMPLATE
