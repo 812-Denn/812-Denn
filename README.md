@@ -4,9 +4,9 @@
 
 ## About Me
 
-[Hello! Im Denzel, im a 3D Artist with 1 year of experience, ive been spending my time mostly on Blender but recently ive also been learning Unity, most of my freetime is mostly spend either on polishing my skills, or practicing clean topology
+Hello! Im Denzel, im a 3D Artist with 1 year of experience, ive been spending my time mostly on Blender but recently ive also been learning Unity, most of my freetime is mostly spend either on polishing my skills, or practicing clean topology
 
-I also have a career in simracing which explains my passion for creating things related to Motorsport
+I also have a career in simracing which explains my passion for creating things related to Racing and Motorsport
 
 - **Currently learning** — Im currently trying to polish my skills in Material, Texturing, and also PostProcessing
 - **Tools I Use** —  Blender, Unity
