@@ -1,6 +1,6 @@
-# Hi, I'm 812-Denn 👋
+# Hi, I'm Denzel Kalalo 👋
 
-**Game Developer · [specialty] · [specialty]**
+**3D Artist · Blender · Unity**
 
 ## About Me
 
