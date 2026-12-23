@@ -33,13 +33,13 @@ I also have a career in simracing which explains my passion for creating things 
 | :--- |
 | **Tools used:** Blender, Unity |
 | Different from my previous HighPoly car design, these cars are a LowPoly game ready asset that is based from real life production car (Lancia Delta Integrale, Audi Quattro S1 E2) both of these models will be put inside the current game|
-| 3rd Gif Here |
+| <img src="lowpoly-cars.png" width="512" alt="Red and yellow low-poly rally cars"> |
 
 | Gas Station Scene |
 | :--- |
 | **Tools used:** Blender, Unity
 | This is a scene made by me with a little guidance from AI in order to set up the scene from blender to Unity, this scene serves the purpose of showcasing my game assets and post-processing|
-| 4th Gif Here |
+| ![Snow falling over the gas station at night](gas-station.gif) |
 
 
 <!-- Add the next Unity project here. Leave a blank line between tables. -->
