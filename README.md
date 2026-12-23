@@ -38,7 +38,7 @@ I also have a career in simracing which explains my passion for creating things 
 | Gas Station Scene |
 | :--- |
 | **Tools used:** Blender, Unity
-| This is a scene made by me with a little guidance from AI in order to set up the scene from blender to Unity, this scene serves the purpose of showcasing my game assets and post-processing|
+| This is a scene made by me with a little guidance from tutorials in order to set up the scene from blender to Unity, this scene serves the purpose of showcasing my game assets and post-processing|
 | ![Snow falling over the gas station at night](gas-station.gif) |
 
 
