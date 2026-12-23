@@ -20,14 +20,14 @@ I also have a career in simracing which explains my passion for creating things 
 | Flatout is an endless rally game designed for those whos looking for a challenge trying to accumulate the highest travelled distance, players will encounter checkpoints as well as obstacles along the way, as of right now the purpose of this game is to showcase some of my LowPoly models that i have made myself |
 | **My contribution** — 3D Models and UI Design |
 | **Note:** Due to my lack of skills in coding, i was assisted by AI for the core code then later fine tuned by me, however the 3D Models, Post-Processing, and Textures were made by me
-| 1st Gif Here |
+| ![Flatout rally gameplay](gif-1.gif) |
 
 
 | HighPoly fictional car |
 | :--- |
 | **Tools used:** Blender, Unity** |
 | This model is a highpoly model from a fictional car made and designed by myself to showcase my skills in 3d modelling, as of right now this car had not been used for any game and might go through more revisions, but in the current state it is ready to be put in a game until further revision |
-| 2nd Gif Here |
+| ![High-poly red car render](gif-2.gif) |
 
 | LowPoly car collection |
 | :--- |
